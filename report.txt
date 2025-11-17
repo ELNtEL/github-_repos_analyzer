@@ -1,0 +1,75 @@
+GitHub Repository Analysis
+Username: ElNtEL
+Generated: 2025-11-17 17:49:43
+============================================================
+
+Total Repositories: 9
+Total Stars: 0
+Total Forks: 0
+Total Size: 77.25 MB
+
+All Repositories:
+------------------------------------------------------------
+
+Name: backendport
+  Description: portfolio django
+  Language: Python
+  Stars: 0
+  Forks: 0
+  URL: https://github.com/ELNtEL/backendport
+
+Name: dzfellah
+  Description: No description
+  Language: Python
+  Stars: 0
+  Forks: 0
+  URL: https://github.com/ELNtEL/dzfellah
+
+Name: frontend
+  Description: ft
+  Language: Vue
+  Stars: 0
+  Forks: 0
+  URL: https://github.com/ELNtEL/frontend
+
+Name: MAIN
+  Description: stins
+  Language: Not specified
+  Stars: 0
+  Forks: 0
+  URL: https://github.com/ELNtEL/MAIN
+
+Name: stin
+  Description: stins
+  Language: Not specified
+  Stars: 0
+  Forks: 0
+  URL: https://github.com/ELNtEL/stin
+
+Name: stinloc
+  Description: stins
+  Language: HTML
+  Stars: 0
+  Forks: 0
+  URL: https://github.com/ELNtEL/stinloc
+
+Name: stinlocalfin
+  Description: stins local 
+  Language: HTML
+  Stars: 0
+  Forks: 0
+  URL: https://github.com/ELNtEL/stinlocalfin
+
+Name: stins-backend
+  Description: stins
+  Language: HTML
+  Stars: 0
+  Forks: 0
+  URL: https://github.com/ELNtEL/stins-backend
+
+Name: stun
+  Description: No description
+  Language: HTML
+  Stars: 0
+  Forks: 0
+  URL: https://github.com/ELNtEL/stun
